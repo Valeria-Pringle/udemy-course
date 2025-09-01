@@ -1,0 +1,27 @@
+{
+  "name": "bmicalculator",
+  "version": "1.0.0",
+  "description": "bmi calc",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "babel src --out-dir dist"
+  },
+  "keywords": [
+    "bmi"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/cli": "^7.22.10",
+    "@babel/preset-env": "^7.22.10",
+    "jest": "^30.1.1",
+    "jest-html-reporter": "^4.3.0"
+  },
+  "babel": {
+    "presets": [
+      "@babel/preset-env"
+    ]
+  }
+
+}
